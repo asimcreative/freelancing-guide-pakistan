@@ -1,0 +1,29 @@
+{
+  "name": "freelancing-guide-pakistan",
+  "version": "1.0.0",
+  "description": "Practical freelancing guide for Pakistani developers: niche, portfolio, Upwork/Fiverr/Freelancer profiles, proposals with templates, pricing, contracts, client communication, payments, taxes, scams and growing into an agency.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "freelancing",
+    "pakistan",
+    "upwork",
+    "fiverr",
+    "freelancer",
+    "proposal-templates",
+    "developers",
+    "remote-work"
+  ],
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "(CC-BY-4.0 AND MIT)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/freelancing-guide-pakistan.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
