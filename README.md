@@ -2,12 +2,7 @@
 
 **A practical, honest guide to starting and growing a freelancing career as a developer in Pakistan:** choosing a niche, building a portfolio, Upwork, Fiverr and Freelancer.com profiles, writing proposals, pricing, contracts, client communication, getting paid, taxes, avoiding scams and growing into an agency. Includes ready-to-use proposal, email and scope templates.
 
-[![CI](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml)
-[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-[![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE)
-[![Chapters: 14](https://img.shields.io/badge/chapters-14-success.svg)](#table-of-contents)
-[![Templates: 27](https://img.shields.io/badge/templates-27-blue.svg)](#templates)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![CI](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml) [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE) [![Chapters: 14](https://img.shields.io/badge/chapters-14-success.svg)](#table-of-contents) [![Templates: 27](https://img.shields.io/badge/templates-27-blue.svg)](#templates) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 Written in English, with occasional tips in Roman Urdu, because that is how many of us actually talk about work.
 
