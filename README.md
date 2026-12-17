@@ -1,6 +1,8 @@
-# Freelancing Guide for Pakistani Developers
+# Freelancing Guide for Pakistani Developers: Upwork, Fiverr, proposals, pricing and payments
 
-**A practical, honest guide to starting and growing a freelancing career as a developer in Pakistan:** choosing a niche, building a portfolio, Upwork, Fiverr and Freelancer.com profiles, writing proposals, pricing, contracts, client communication, getting paid, taxes, avoiding scams and growing into an agency. Includes ready-to-use proposal, email and scope templates.
+Freelancing Guide for Pakistani Developers is a free, open-source guide for developers in Pakistan that explains how to start and grow a freelancing career: choosing a niche, building a portfolio, Upwork, Fiverr and Freelancer.com profiles, writing proposals, pricing, contracts, client communication, getting paid, taxes, avoiding scams and growing into an agency. It includes ready-to-use proposal, email and scope templates, and is written by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
+
+**Start reading: [Chapter 1, Choosing a Niche](docs/01-choosing-a-niche.md)** · Get a local copy: `git clone https://github.com/asimcreative/freelancing-guide-pakistan.git`
 
 [![CI](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml) [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE) [![Chapters: 14](https://img.shields.io/badge/chapters-14-success.svg)](#table-of-contents) [![Templates: 27](https://img.shields.io/badge/templates-27-blue.svg)](#templates) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -15,6 +17,7 @@ Written in English, with occasional tips in Roman Urdu, because that is how many
 - [Templates](#templates)
 - [How to use this guide](#how-to-use-this-guide)
 - [A note on fees, rules and taxes](#a-note-on-fees-rules-and-taxes)
+- [FAQ](#faq)
 - [Checks](#checks)
 - [Contributing](#contributing)
 - [License](#license)
@@ -75,6 +78,28 @@ Always:
 - consult a **qualified tax adviser** (and a lawyer for significant contracts or business setup).
 
 The automated check in this repository even enforces this: the payments and taxes chapters may not contain percentages or currency amounts.
+
+## FAQ
+
+### Is the guide free?
+
+Yes. The text and templates are free under CC BY 4.0, and you may use the templates in your own proposals, emails and client documents without attribution.
+
+### Should I start with Upwork, Fiverr or Freelancer.com?
+
+Start with one or two platforms and build complete, focused profiles there instead of half-finished profiles everywhere. Upwork suits you if you can write good proposals and want long-term or larger projects, Fiverr suits services you can package clearly, and Freelancer.com is another job-board style marketplace; [chapter 3](docs/03-platform-profiles.md) compares them.
+
+### How do freelancers in Pakistan receive payments?
+
+Methods commonly used include Payoneer, direct transfer to a local bank account where the platform offers it, and international wire transfer. Methods, fees and limits change, so check your platform's payment settings and your bank, and compare the total amount that reaches your PKR account ([chapter 10](docs/10-receiving-payments.md)).
+
+### Do I have to pay tax on freelancing income in Pakistan?
+
+Declaring your income according to the law that applies to you is a legal obligation. [Chapter 11](docs/11-taxes.md) explains key terms such as FBR, NTN, IRIS, ATL and PSEB as general information, not tax advice, so consult a qualified tax adviser and the FBR's official sources.
+
+### Why does the guide not quote platform fees or tax rates?
+
+Fees, exchange rates, withdrawal limits and tax rates change often and differ between people, so the guide points you to the current official sources instead. The automated check in this repository fails if the payments and taxes chapters contain percentages or currency amounts.
 
 ## Checks
 
