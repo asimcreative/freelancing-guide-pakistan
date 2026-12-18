@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `npm test` now fails when a chapter section is missing from its "In this chapter" list, or a template is missing from its file's "## Templates" list, so the in-page contents cannot drift from the headings.
+
+### Fixed
+
+- README: the email templates row now mentions the "Check-in after the project" template, which was missing from the list.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added

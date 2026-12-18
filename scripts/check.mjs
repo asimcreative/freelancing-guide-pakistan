@@ -6,10 +6,11 @@
 //    folder that exists, and the #anchor matches a heading in that file
 //    (GitHub-style heading slugs). Fenced code blocks and inline code are ignored.
 // 3. Every fenced code block is closed.
-// 4. Every chapter has a title, an "In this chapter" list, a "Key takeaways"
-//    section and a link back to the README.
-// 5. Every template file lists its templates, each template (### heading) has a
-//    code block to copy, and the README badge shows the right template count.
+// 4. Every chapter has a title, an "In this chapter" list that links every
+//    "## " section, a "Key takeaways" section and a link back to the README.
+// 5. Every template file has a "## Templates" list that links every template
+//    (### heading), each template has a code block to copy, and the README
+//    badge shows the right template count.
 // 6. The payments and taxes chapters contain no percentages or currency amounts,
 //    because fees, limits and tax rates change and must be checked at the source.
 
@@ -91,17 +92,34 @@ function slugify(heading) {
     .replace(/ /g, '-');
 }
 
+/** Slug of a heading line's text, as GitHub builds it (before duplicate numbering). */
+function headingSlug(text) {
+  return slugify(
+    text
+      .replace(/`([^`]*)`/g, '$1')
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/\*\*|__/g, ''),
+  );
+}
+
+/** The #anchors linked from the list under `heading`, up to the next "## " heading. */
+function listAnchors(prose, heading) {
+  const start = prose.indexOf(heading);
+  const anchors = new Set();
+  if (start === -1) return anchors;
+  for (let i = start + 1; i < prose.length && !/^## /.test(prose[i]); i += 1) {
+    for (const match of prose[i].matchAll(/\]\(#([^)\s]+)\)/g)) anchors.add(decodeURIComponent(match[1]).toLowerCase());
+  }
+  return anchors;
+}
+
 function headingSlugs(markdown) {
   const slugs = new Set();
   const seen = new Map();
   for (const line of scan(markdown).prose) {
     const match = line.match(/^#{1,6}\s+(.+?)\s*#*\s*$/);
     if (!match) continue;
-    const text = match[1]
-      .replace(/`([^`]*)`/g, '$1')
-      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
-      .replace(/\*\*|__/g, '');
-    const base = slugify(text);
+    const base = headingSlug(match[1]);
     const count = seen.get(base) ?? 0;
     seen.set(base, count + 1);
     slugs.add(count === 0 ? base : `${base}-${count}`);
@@ -180,6 +198,12 @@ for (const file of chapters) {
   if (!prose.includes('## In this chapter')) problems.push(`${rel}: no "## In this chapter" list`);
   if (!prose.includes('## Key takeaways')) problems.push(`${rel}: no "## Key takeaways" section`);
   if (!prose.some((line) => line.includes('](../README.md#table-of-contents)'))) problems.push(`${rel}: no link back to the README`);
+  const listed = listAnchors(prose, '## In this chapter');
+  prose.forEach((line, i) => {
+    if (/^## /.test(line) && line !== '## In this chapter' && !listed.has(headingSlug(line.slice(3)))) {
+      problems.push(`${rel}:${i + 1}: section "${line.slice(3)}" is missing from the "In this chapter" list`);
+    }
+  });
   const sections = prose.filter((line) => /^## /.test(line) && line !== '## In this chapter').length;
   const words = prose.join(' ').split(/\s+/).filter(Boolean).length;
   chapterStats.push([rel, sections, words]);
@@ -196,7 +220,11 @@ for (const file of templates) {
   prose.forEach((line, i) => {
     if (/^### \S/.test(line)) headings.push(i);
   });
+  const listed = listAnchors(prose, '## Templates');
   headings.forEach((start, index) => {
+    if (!listed.has(headingSlug(prose[start].slice(4)))) {
+      problems.push(`${rel}:${start + 1}: template "${prose[start].slice(4)}" is missing from the "## Templates" list`);
+    }
     const end = index + 1 < headings.length ? headings[index + 1] : lines.length;
     if (!blockStarts.some((b) => b > start && b < end)) {
       problems.push(`${rel}:${start + 1}: template "${prose[start].slice(4)}" has no code block`);

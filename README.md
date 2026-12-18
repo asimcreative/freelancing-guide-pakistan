@@ -56,7 +56,7 @@ Examples lean towards web development (Laravel, WordPress, Shopify, JavaScript),
 | Template | Contents |
 | --- | --- |
 | [Proposal templates](templates/proposal-templates.md) | Bug fix, new feature, new website, speed optimisation, long-term role, paid discovery, invitation reply, follow-up |
-| [Email and message templates](templates/email-templates.md) | Kick-off, access request, progress update, milestone review, scope change quote, delay notice, invoice, payment reminders, review request, rate increase, declining work, ending a contract, cold email to an agency |
+| [Email and message templates](templates/email-templates.md) | Kick-off, access request, progress update, milestone review, scope change quote, delay notice, invoice, payment reminders, review request, check-in after the project, rate increase, declining work, ending a contract, cold email to an agency |
 | [Scope and estimate template](templates/scope-and-estimate-template.md) | Scope document, estimate worksheet, milestone and payment plan, change request, filled-in example |
 
 ## How to use this guide
@@ -111,8 +111,8 @@ npm test
 
 - all required files exist and every chapter and template is linked from the README,
 - every relative link and `#anchor` in the Markdown files resolves,
-- every chapter has a title, an "In this chapter" list, a "Key takeaways" section and a link back to the README,
-- every template file lists its templates and each template has a code block to copy,
+- every chapter has a title, an "In this chapter" list that links every section, a "Key takeaways" section and a link back to the README,
+- every template file lists all of its templates and each template has a code block to copy,
 - the payments and taxes chapters contain no percentages or currency amounts.
 
 ## Contributing
