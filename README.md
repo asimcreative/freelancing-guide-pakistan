@@ -41,7 +41,7 @@ Examples lean towards web development (Laravel, WordPress, Shopify, JavaScript),
 | 3 | [Upwork, Fiverr and Freelancer.com Profiles](docs/03-platform-profiles.md) | Choosing a platform, titles and overviews, Fiverr gig packages, LinkedIn and direct clients |
 | 4 | [Writing Proposals](docs/04-writing-proposals.md) | Which jobs to apply for, proposal structure, strong first lines, bad vs good example |
 | 5 | [Pricing and Estimates](docs/05-pricing-and-estimates.md) | Hourly vs fixed vs value-based, minimum rate, task-based estimates, negotiation, raising rates |
-| 6 | [Contracts and Scope](docs/06-contracts-and-scope.md) | Scope documents, milestones and deposits, direct-client agreements, scope creep |
+| 6 | [Contracts and Scope](docs/06-contracts-and-scope.md) | Scope documents, milestones and deposits, direct-client agreements, scope creep, AI tools on client work |
 | 7 | [Client Communication](docs/07-client-communication.md) | Kick-off, progress updates, time zones, clear English, bad news, outages |
 | 8 | [Delivery and Revisions](docs/08-delivery-and-revisions.md) | Staging and milestones, pre-delivery checklist, revisions vs new features, handover |
 | 9 | [Getting Reviews](docs/09-getting-reviews.md) | First reviews, asking at the right time, handling bad reviews, repeat clients |
