@@ -13,6 +13,7 @@ Getting paid is where many new freelancers get confused: platform balances, with
 - [Payoneer](#payoneer)
 - [Direct transfer to a Pakistani bank account](#direct-transfer-to-a-pakistani-bank-account)
 - [Getting paid by direct clients](#getting-paid-by-direct-clients)
+- [When a client pays late or not at all](#when-a-client-pays-late-or-not-at-all)
 - [Keep records of every payment](#keep-records-of-every-payment)
 - [Comparing options: questions to ask](#comparing-options-questions-to-ask)
 - [Security and scam warnings](#security-and-scam-warnings)
@@ -84,6 +85,23 @@ Without a platform, you are responsible for invoicing and collecting payment:
 - **Clarify who pays transfer charges,** so the amount you receive is not unexpectedly reduced.
 - **Confirm the money has arrived in your account** before delivering final files. A screenshot of a "sent" transfer is not payment.
 
+## When a client pays late or not at all
+
+Most late payments are forgotten invoices or slow accounts departments, not bad intentions. Follow the same calm steps every time:
+
+1. **Check your own side first.** Did the invoice reach the right person, with the correct amount and bank details? Is the money already on its way or waiting at your bank for a document or purpose of payment?
+2. **Send a friendly reminder** a day or two after the due date ([template](../templates/email-templates.md#friendly-payment-reminder)).
+3. **Send a firm reminder and pause the work** if there is no answer after about a week ([template](../templates/email-templates.md#firm-payment-reminder)). Pause only as your agreement allows, and say clearly what will restart the work.
+4. **Contact another person at the company,** such as accounts or the founder. Your contact may be on leave or may have left.
+5. **Send a final notice** with one last date and what happens after it ([template](../templates/email-templates.md#final-payment-notice)).
+6. **Decide if it is worth going further.** For a large amount, ask a lawyer what is realistic when the client is in another country. For a small amount, closing the project and moving on often costs less than chasing it.
+
+On a platform, use the platform's own process instead: message the client there, then open a dispute from the contract. Disputes usually have a time limit, so check the current rules as soon as a payment looks late.
+
+Some things make it worse: do not delete or break the client's website, do not lock them out of accounts they own, and do not post about them in public while you are still trying to get paid. These can turn a client who owes you money into a client with a complaint against you.
+
+The best protection comes before the work: a deposit, small milestones, and final files handed over after the last payment ([chapter 6](06-contracts-and-scope.md#milestones-and-upfront-payments)). Then a client who disappears costs you one milestone, not a whole project.
+
 ## Keep records of every payment
 
 Good records make taxes, bank questions and disputes much easier:
@@ -120,6 +138,7 @@ Before choosing or switching a method, check the current answers to:
 - Compare the total amount that reaches your PKR account, not a single fee.
 - Use accounts in your own name with consistent, accurate details.
 - Invoice direct clients properly and confirm funds have arrived before final delivery.
+- Chase late payments step by step: reminder, firm reminder, pause, final notice.
 - Keep records of every payment for taxes and disputes.
 
 ---
