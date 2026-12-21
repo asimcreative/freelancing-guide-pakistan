@@ -12,6 +12,7 @@
 - [What to put in a direct-client agreement](#what-to-put-in-a-direct-client-agreement)
 - [Handling scope creep politely](#handling-scope-creep-politely)
 - [Access, credentials and ownership](#access-credentials-and-ownership)
+- [Using AI tools on client work](#using-ai-tools-on-client-work)
 - [Key takeaways](#key-takeaways)
 
 > ⚠️ This chapter is practical guidance, not legal advice. For large contracts, unusual terms or anything you do not understand, consult a qualified lawyer.
@@ -97,6 +98,28 @@ Small favours are fine when you choose to give them. Just say so ("I've added th
 - **Work in a Git repository the client can access,** or deliver the full source at agreed milestones.
 - **Remove your access** or ask the client to revoke it when the project ends.
 
+## Using AI tools on client work
+
+AI coding and writing assistants can save time, but on client work they raise questions about confidentiality, ownership and trust. Settle them before the project starts, not after a client finds out:
+
+- **Read the job post and the agreement first.** Some clients forbid AI tools, some expect them, and many have never thought about it. If nothing is written, ask.
+- **Never paste private data into a tool the client has not approved:** passwords, API keys, customer records, production logs, or source code covered by a confidentiality clause. Pasting it into an outside service can be a breach of confidentiality even if nothing bad happens.
+- **Check the tool's current terms** for two things: whether your input is stored or used for training, and who may use the output commercially. The answer can differ between a free and a paid plan.
+- **You are responsible for everything you deliver.** Read, run and test generated code as if a stranger had sent it. Look for security mistakes, invented functions or packages, and code you cannot explain. "The tool wrote it" is not an answer when the client reports a bug.
+- **Be honest if the client asks,** and do not show generated work in your portfolio as proof of a skill you do not have. The first technical call will show the difference.
+- **Price the result, not the typing.** On fixed-price work, finishing faster is your gain. On hourly work, bill only the hours you really worked.
+
+A short clause is enough for most projects:
+
+```text
+The developer may use AI tools to assist with the work. No confidential
+information, credentials or personal data will be entered into them without
+the client's written approval. The developer reviews and tests all delivered
+work and remains responsible for its quality.
+```
+
+> 💡 **Tip:** Client ka code ya data kisi bhi AI tool mein daalne se pehle ijazat lein. Ek line ka message aap ko baad ke bare masle se bacha sakta hai.
+
 ## Key takeaways
 
 - Write down deliverables, out-of-scope items, assumptions, revisions and payment terms before starting.
@@ -104,6 +127,7 @@ Small favours are fine when you choose to give them. Just say so ("I've added th
 - Use a short, plain-language agreement for direct clients, and get legal advice for anything significant.
 - Handle new requests with options and written approval, not silent extra work.
 - Treat client credentials and ownership carefully.
+- Agree on the use of AI tools in writing, keep private data out of them, and test everything you deliver.
 
 ---
 

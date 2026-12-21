@@ -9,6 +9,7 @@ All notable changes to this project are documented in this file. The format foll
 - `npm test` now fails when a chapter section is missing from its "In this chapter" list, or a template is missing from its file's "## Templates" list, so the in-page contents cannot drift from the headings.
 - Chapter 10: "When a client pays late or not at all", a step-by-step way to chase an unpaid invoice, on and off the platforms. The email templates had two payment reminders, but no chapter covered the steps around them or what to do when both are ignored.
 - Email template: "Final payment notice" (28 templates in total).
+- Chapter 6: "Using AI tools on client work", covering permission, private data, responsibility for the result and a sample clause. The guide did not mention AI tools before.
 
 ### Fixed
 
