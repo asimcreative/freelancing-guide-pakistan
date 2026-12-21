@@ -4,7 +4,7 @@ Freelancing Guide for Pakistani Developers is a free, open-source guide for deve
 
 **Start reading: [Chapter 1, Choosing a Niche](docs/01-choosing-a-niche.md)** · Get a local copy: `git clone https://github.com/asimcreative/freelancing-guide-pakistan.git`
 
-[![CI](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml) [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE) [![Chapters: 14](https://img.shields.io/badge/chapters-14-success.svg)](#table-of-contents) [![Templates: 27](https://img.shields.io/badge/templates-27-blue.svg)](#templates) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![CI](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/freelancing-guide-pakistan/actions/workflows/ci.yml) [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE) [![Chapters: 14](https://img.shields.io/badge/chapters-14-success.svg)](#table-of-contents) [![Templates: 27](https://img.shields.io/badge/templates-28-blue.svg)](#templates) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 Written in English, with occasional tips in Roman Urdu, because that is how many of us actually talk about work.
 
@@ -45,7 +45,7 @@ Examples lean towards web development (Laravel, WordPress, Shopify, JavaScript),
 | 7 | [Client Communication](docs/07-client-communication.md) | Kick-off, progress updates, time zones, clear English, bad news, outages |
 | 8 | [Delivery and Revisions](docs/08-delivery-and-revisions.md) | Staging and milestones, pre-delivery checklist, revisions vs new features, handover |
 | 9 | [Getting Reviews](docs/09-getting-reviews.md) | First reviews, asking at the right time, handling bad reviews, repeat clients |
-| 10 | [Receiving Payments in Pakistan](docs/10-receiving-payments.md) | How money flows, Payoneer, bank transfers, direct clients, records, payment scams |
+| 10 | [Receiving Payments in Pakistan](docs/10-receiving-payments.md) | How money flows, Payoneer, bank transfers, direct clients, late payments, records, payment scams |
 | 11 | [Taxes (General Overview)](docs/11-taxes.md) | Key terms (FBR, NTN, IRIS, ATL, PSEB), questions for a tax adviser, records, yearly routine |
 | 12 | [Avoiding Scams](docs/12-avoiding-scams.md) | Red flags, common scams, fake courses, account security, fair test tasks |
 | 13 | [Time Management](docs/13-time-management.md) | Weekly planning, deep work, time tracking, workload, night shifts and health |
@@ -56,7 +56,7 @@ Examples lean towards web development (Laravel, WordPress, Shopify, JavaScript),
 | Template | Contents |
 | --- | --- |
 | [Proposal templates](templates/proposal-templates.md) | Bug fix, new feature, new website, speed optimisation, long-term role, paid discovery, invitation reply, follow-up |
-| [Email and message templates](templates/email-templates.md) | Kick-off, access request, progress update, milestone review, scope change quote, delay notice, invoice, payment reminders, review request, check-in after the project, rate increase, declining work, ending a contract, cold email to an agency |
+| [Email and message templates](templates/email-templates.md) | Kick-off, access request, progress update, milestone review, scope change quote, delay notice, invoice, payment reminders and final notice, review request, check-in after the project, rate increase, declining work, ending a contract, cold email to an agency |
 | [Scope and estimate template](templates/scope-and-estimate-template.md) | Scope document, estimate worksheet, milestone and payment plan, change request, filled-in example |
 
 ## How to use this guide

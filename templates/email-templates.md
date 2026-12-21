@@ -17,6 +17,7 @@ Replace everything in `[square brackets]`, and adjust the tone to the client. Sh
 - [Invoice email](#invoice-email)
 - [Friendly payment reminder](#friendly-payment-reminder)
 - [Firm payment reminder](#firm-payment-reminder)
+- [Final payment notice](#final-payment-notice)
 - [Asking for a review](#asking-for-a-review)
 - [Check-in after the project](#check-in-after-the-project)
 - [Rate increase notice](#rate-increase-notice)
@@ -221,6 +222,32 @@ by [date].
 ```
 
 Stay polite and factual. Refer to the agreement you made at the start ([Contracts and Scope](../docs/06-contracts-and-scope.md#what-to-put-in-a-direct-client-agreement)).
+
+### Final payment notice
+
+Send once, when both reminders were ignored. Only mention steps you are really ready to take.
+
+```text
+Subject: Final notice: invoice [number], [amount]
+
+Hi [client name],
+
+Invoice [number] for [amount] was due on [date] and is now [X] days overdue.
+I wrote on [date] and [date] and have not received a reply.
+
+Please pay the full amount by [final date], or send me a date in writing
+if you need a payment plan. The invoice is attached again.
+
+If I don't hear from you by [final date], I'll close the project, the
+undelivered work will stay with me, and I'll [next step, for example:
+take advice on recovering the amount].
+
+I'd prefer to settle this directly with you.
+
+[Your name]
+```
+
+What to do before and after this message is in [Receiving Payments](../docs/10-receiving-payments.md#when-a-client-pays-late-or-not-at-all).
 
 ### Asking for a review
 
